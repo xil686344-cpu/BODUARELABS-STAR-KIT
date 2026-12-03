@@ -17,4 +17,12 @@ Test: `python -m pytest kit/tests/ -q`. CI läuft bei jedem Push.
 
 MIT — siehe `LICENSE`.
 
+## Monterey auf Mac Pro 2013 (Trashcan): TIPPS und WORKAROUNDS
+
+Gedacht für diesen Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — 6-Kern-Xeon, 64 GB RAM, doppelte AMD FirePro D500 — mit macOS Monterey (12.x)**, dem letzten offiziellen macOS für dieses Gerät. Catalina wird weiterhin unterstützt: unten zusätzliche Hinweise für Monterey.
+
+- **Auf Monterey**: reine Engines ohne Abhängigkeiten — einfaches `python3` (Intel von python.org) reicht zum Testen, nichts zu installieren.
+- **Komplett offline**: kein Netz, keine Modelle, kein Konto — läuft überall, Trashcan inklusive.
+- **WORKAROUND**: Falls ein Import scheitert, prüfe, ob du Python aus dem App-Ordner startest (`cd` ins Repo vor `python3`).
+
 <p align="center">BoduareLabs ©</p>

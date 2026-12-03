@@ -14,3 +14,12 @@ only the engines it needs plus its own `data.json`.
   plus readability stats (never machine-rewrites your text).
 
 Test: `python -m pytest kit/tests/ -q`. CI runs it on every push.
+
+
+## Monterey on Mac Pro 2013 (Trashcan): TIPS and WORKAROUNDS
+
+Written for this Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — 6-core Xeon, 64 GB RAM, dual AMD FirePro D500 — running macOS Monterey (12.x)**, the last official macOS for this machine. Catalina is still supported: below are extra notes for Monterey.
+
+- **On Monterey**: pure engines with zero dependencies — plain `python3` (python.org Intel) is enough to test them, nothing to install.
+- **Fully offline**: no network, no models, no account — they run anywhere, Trashcan included.
+- **WORKAROUND**: if an import fails, check you're launching Python from the app folder (`cd` into the repo before `python3`).

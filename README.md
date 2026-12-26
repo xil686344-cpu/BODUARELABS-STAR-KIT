@@ -23,3 +23,8 @@ Written for this Mac: **Mac Pro 2013 (MacPro6,1, Trashcan) — 6-core Xeon, 64 G
 - **On Monterey**: pure engines with zero dependencies — plain `python3` (python.org Intel) is enough to test them, nothing to install.
 - **Fully offline**: no network, no models, no account — they run anywhere, Trashcan included.
 - **WORKAROUND**: if an import fails, check you're launching Python from the app folder (`cd` into the repo before `python3`).
+
+## Linea base di pensiero — metodo "Ruoli, non contenitori" (2026-12-26)
+Vedi `METODO-LINEA-BASE.md` nella root di questa repo (testo completo, 8 fasi).
+Attivala con: "applica la linea base" / "brainstorming vero" / "non e' il massimo".
+Regola: classifica prima i vincoli (H hard / E engineering / C convenzionale / I ignoto), separa i ruoli dai contenitori, prototipo minimo con soglia scritta prima. Ogni "impossibile" va datato: "impossibile con [strumenti] al [data]".
